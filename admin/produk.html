@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Produk</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .menu-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .menu {
+            background-color: #333;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .menu h2 {
+            margin: 0;
+            padding: 15px;
+            color: white;
+            background-color: #555;
+            text-align: center;
+        }
+
+        .menu ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu li {
+            float: left;
+        }
+
+        .menu li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .menu li a:hover {
+            background-color: #111;
+            color: green;
+        }
+
+        /* Menu Produk */
+        #menu-produk li a {
+            background-color: #4CAF50;
+        }
+
+        #menu-produk li a:hover {
+            background-color: #45a049;
+        }
+
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <!-- Menu Produk -->
+        <div class="menu" id="menu-produk">
+            <h2>Menu Produk</h2>
+            <ul class="clearfix">
+                <li><a href="#tambah-produk">Tambah Produk</a></li>
+                <li><a href="#daftar-produk">Daftar Produk</a></li>
+                <li><a href="#edit-produk">Edit Produk</a></li>
+                <li><a href="#hapus-produk">Hapus Produk</a></li>
+                <li><a href="#hapus-produk">Hapus Produk</a></li>
+            </ul>
+        </div>
+</body>
+</html>

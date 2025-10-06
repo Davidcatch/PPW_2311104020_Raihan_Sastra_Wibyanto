@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Produk dan Member</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .menu-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .menu {
+            background-color: #333;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .menu h2 {
+            margin: 0;
+            padding: 15px;
+            color: white;
+            background-color: #555;
+            text-align: center;
+        }
+
+        .menu ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu li {
+            float: left;
+        }
+
+        .menu li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .menu li a:hover {
+            background-color: #111;
+            color: blue;
+        }
+
+        /* Menu Member */
+        #menu-member li a {
+            background-color: #2196F3; 
+        }
+
+        #menu-member li a:hover {
+            background-color: #0b7dda;
+        }
+
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+
+        <!-- Menu Member -->
+        <div class="menu" id="menu-member">
+            <h2>Menu Member</h2>
+            <ul class="clearfix">
+                <li><a href="#daftar-member">Daftar Member</a></li>
+                <li><a href="#tambah-member">Tambah Member</a></li>
+                <li><a href="#edit-member">Edit Member</a></li>
+                <li><a href="#hapus-member">Hapus Member</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
